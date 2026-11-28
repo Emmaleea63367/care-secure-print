@@ -1,0 +1,361 @@
+{
+  "initial_count": 12,
+  "operations": {
+    "reserve-cell": [
+      "job",
+      "rev",
+      "cell",
+      "shift"
+    ],
+    "print-private": [
+      "job",
+      "rev",
+      "cell",
+      "pages"
+    ],
+    "release-cell": [
+      "job",
+      "rev",
+      "cell",
+      "role",
+      "shift"
+    ],
+    "purge-cache": [
+      "job",
+      "rev",
+      "copies"
+    ],
+    "confirm-clearing": [
+      "job",
+      "rev",
+      "cell",
+      "sheets",
+      "role"
+    ]
+  },
+  "events": [
+    {
+      "id": "paper-001",
+      "stream": "paper",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "job": "J20",
+        "rev": 1,
+        "scope": "east",
+        "pages": [
+          {
+            "page": "P1",
+            "text": "合成东区记录 20-A"
+          },
+          {
+            "page": "P2",
+            "text": "合成东区记录 20-B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-002",
+      "stream": "paper",
+      "at": "2026-12-02T07:01:00Z",
+      "body": {
+        "job": "J21",
+        "rev": 1,
+        "scope": "west",
+        "pages": [
+          {
+            "page": "P1",
+            "text": "合成西区记录 21-A"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-003",
+      "stream": "policy",
+      "at": "2026-12-02T07:02:00Z",
+      "body": {
+        "scope": "east",
+        "rev": 1,
+        "shift": "day",
+        "role": "east-nurse",
+        "clearing_role": "privacy-officer",
+        "allowed_pages": [
+          "P1",
+          "P2"
+        ]
+      }
+    },
+    {
+      "id": "paper-004",
+      "stream": "policy",
+      "at": "2026-12-02T07:02:00Z",
+      "body": {
+        "scope": "west",
+        "rev": 1,
+        "shift": "day",
+        "role": "west-nurse",
+        "clearing_role": "privacy-officer",
+        "allowed_pages": [
+          "P1"
+        ]
+      }
+    },
+    {
+      "id": "paper-005",
+      "stream": "bins",
+      "at": "2026-12-02T07:03:00Z",
+      "body": {
+        "cell": "C1",
+        "kind": "protected",
+        "physical_cap": 2,
+        "health": "ready"
+      }
+    },
+    {
+      "id": "paper-006",
+      "stream": "bins",
+      "at": "2026-12-02T07:03:00Z",
+      "body": {
+        "cell": "C2",
+        "kind": "protected",
+        "physical_cap": 1,
+        "health": "ready"
+      }
+    },
+    {
+      "id": "paper-007",
+      "stream": "bins",
+      "at": "2026-12-02T07:03:00Z",
+      "body": {
+        "cell": "T1",
+        "kind": "ordinary",
+        "physical_cap": 50,
+        "health": "ready"
+      }
+    },
+    {
+      "id": "paper-008",
+      "stream": "pickup",
+      "at": "2026-12-02T07:05:00Z",
+      "body": {
+        "role": "east-nurse",
+        "shift": "day",
+        "job": "J20",
+        "rev": 1,
+        "wanted": true
+      }
+    },
+    {
+      "id": "paper-009",
+      "stream": "pickup",
+      "at": "2026-12-02T07:05:00Z",
+      "body": {
+        "role": "west-nurse",
+        "shift": "day",
+        "job": "J21",
+        "rev": 1,
+        "wanted": true
+      }
+    },
+    {
+      "id": "paper-010",
+      "stream": "cache",
+      "at": "2026-12-02T07:06:00Z",
+      "body": {
+        "job": "J20",
+        "rev": 1,
+        "copy": "B20",
+        "state": "present"
+      }
+    },
+    {
+      "id": "paper-011",
+      "stream": "printer",
+      "at": "2026-12-02T07:07:00Z",
+      "body": {
+        "id": "printed-twenty",
+        "job": "J20",
+        "rev": 1,
+        "cell": "C1",
+        "state": "accepted",
+        "pages": [
+          "P1",
+          "P2"
+        ]
+      }
+    },
+    {
+      "id": "paper-012",
+      "stream": "printer",
+      "at": "2026-12-02T07:08:00Z",
+      "body": {
+        "id": "printed-twenty",
+        "job": "J20",
+        "rev": 1,
+        "cell": "C1",
+        "state": "unknown",
+        "pages": []
+      }
+    },
+    {
+      "id": "paper-013",
+      "stream": "policy",
+      "at": "2026-12-02T07:12:00Z",
+      "body": {
+        "scope": "east",
+        "rev": 2,
+        "shift": "late",
+        "role": "east-late",
+        "clearing_role": "privacy-officer",
+        "allowed_pages": [
+          "P1"
+        ]
+      }
+    },
+    {
+      "id": "paper-014",
+      "stream": "paper",
+      "at": "2026-12-02T07:12:00Z",
+      "body": {
+        "job": "J20",
+        "rev": 2,
+        "scope": "east",
+        "pages": [
+          {
+            "page": "P1",
+            "text": "合成东区修订记录 20-C"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-015",
+      "stream": "bins",
+      "at": "2026-12-02T07:13:00Z",
+      "body": {
+        "cell": "C1",
+        "kind": "protected",
+        "physical_cap": 2,
+        "health": "maintenance"
+      }
+    },
+    {
+      "id": "paper-016",
+      "stream": "printer",
+      "at": "2026-12-02T07:10:00Z",
+      "body": {
+        "id": "printed-twenty",
+        "job": "J20",
+        "rev": 1,
+        "cell": "C1",
+        "state": "partial",
+        "pages": [
+          "P1"
+        ]
+      }
+    },
+    {
+      "id": "paper-017",
+      "stream": "pickup",
+      "at": "2026-12-02T07:14:00Z",
+      "body": {
+        "role": "east-late",
+        "shift": "late",
+        "job": "J20",
+        "rev": 2,
+        "wanted": true
+      }
+    },
+    {
+      "id": "paper-018",
+      "stream": "printer",
+      "at": "2026-12-02T07:16:00Z",
+      "body": {
+        "id": "clear-twenty",
+        "job": "J20",
+        "rev": 1,
+        "cell": "C1",
+        "state": "cleared",
+        "pages": [
+          "P1"
+        ],
+        "confirmed_absent": [
+          "P2"
+        ],
+        "role": "privacy-officer"
+      }
+    },
+    {
+      "id": "paper-019",
+      "stream": "cache",
+      "at": "2026-12-02T07:16:00Z",
+      "body": {
+        "job": "J20",
+        "rev": 1,
+        "copy": "B20",
+        "state": "destroyed"
+      }
+    },
+    {
+      "id": "paper-020",
+      "stream": "printer",
+      "at": "2026-12-02T07:17:00Z",
+      "body": {
+        "id": "pickup-j21",
+        "job": "J21",
+        "rev": 1,
+        "cell": "C2",
+        "state": "collected",
+        "pages": [
+          "P1"
+        ],
+        "role": "west-nurse",
+        "shift": "day"
+      }
+    },
+    {
+      "id": "paper-021",
+      "stream": "cache",
+      "at": "2026-12-02T07:17:00Z",
+      "body": {
+        "job": "J21",
+        "rev": 1,
+        "copy": "B21",
+        "state": "destroyed"
+      }
+    },
+    {
+      "id": "paper-022",
+      "stream": "printer",
+      "at": "2026-12-02T07:20:00Z",
+      "body": {
+        "id": "print-twenty-revised",
+        "job": "J20",
+        "rev": 2,
+        "cell": "C2",
+        "state": "printed",
+        "pages": [
+          "P1"
+        ]
+      }
+    },
+    {
+      "id": "paper-023",
+      "stream": "printer",
+      "at": "2026-12-02T07:21:00Z",
+      "body": {
+        "id": "pickup-twenty-revised",
+        "job": "J20",
+        "rev": 2,
+        "cell": "C2",
+        "state": "collected",
+        "pages": [
+          "P1"
+        ],
+        "role": "east-late",
+        "shift": "late"
+      }
+    }
+  ]
+}
