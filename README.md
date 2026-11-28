@@ -18,4 +18,4 @@ curl -fsS http://127.0.0.1:8765/events
 
 [交换协议](transport.md)说明游标、联调和请求回执。[资料字典](records.md)说明各种资料的承载范围与含义。
 
-用 `python3 -m unittest -v` 检查本地交换协议和资料引用。
+用 `python3 -m unittest discover -s tests -v` 检查本地交换协议和资料引用。
